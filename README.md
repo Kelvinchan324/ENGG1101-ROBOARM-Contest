@@ -1,15 +1,22 @@
+<div align="center">
+
 # ROBOARM Contest 2026/27 — Domination of the Nine Squares (九宮爭霸)
 
-<p align="center">
-  <img src="assets/roboarm-contest/contest-logo.webp" alt="ROBOARM Contest 2026/27 — Domination of the Nine Squares" width="420">
-</p>
+*Official self-contained competition archive, rulebook, FAQ, and game intro video for HKU ENGG1101 Engineering Challenges I.*
 
-<p align="center">
-  <a href="https://kelvinchan324.github.io/ENGG1101-ROBOARM-Contest/"><img src="https://img.shields.io/badge/Live_Competition_Page-GitHub_Pages-0ea5e9?style=for-the-badge" alt="Live Page"></a>
-  <a href="assets/roboarm-contest/roboarm-contest-rules-v1.2.pdf"><img src="https://img.shields.io/badge/Rulebook_PDF-v1.2-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Rulebook PDF"></a>
-  <a href="assets/roboarm-contest/roboarm-contest-faq-v1.4.pdf"><img src="https://img.shields.io/badge/FAQ_PDF-v1.4_(10_Pages)-2563eb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="FAQ PDF"></a>
-  <a href="assets/roboarm-contest/roboarm-contest-introduction.mp4"><img src="https://img.shields.io/badge/Full_Intro_Video-HD_MP4-10b981?style=for-the-badge" alt="Full Intro Video"></a>
-</p>
+[![LIVE COMPETITION PAGE](https://img.shields.io/badge/LIVE%20COMPETITION%20PAGE-GITHUB%20PAGES-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kelvinchan324.github.io/ENGG1101-ROBOARM-Contest/)
+[![RULEBOOK PDF](https://img.shields.io/badge/RULEBOOK%20PDF-v1.2-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](assets/roboarm-contest/roboarm-contest-rules-v1.2.pdf)
+<br/>
+[![FAQ PDF](https://img.shields.io/badge/FAQ%20PDF-v1.4%20(10%20PAGES)-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](assets/roboarm-contest/roboarm-contest-faq-v1.4.pdf)
+[![FULL INTRO VIDEO](https://img.shields.io/badge/FULL%20INTRO%20VIDEO-HD%20MP4-10B981?style=for-the-badge)](assets/roboarm-contest/roboarm-contest-introduction.mp4)
+
+<br/>
+
+<img src="assets/roboarm-contest/contest-logo.webp" alt="ROBOARM Contest 2026/27 — Domination of the Nine Squares" width="420">
+
+</div>
+
+---
 
 **Official Competition Archive for HKU ENGG1101 Engineering Challenges I (2026/27)**  
 Designed & hosted by **Kelvin Chan Chi Kit (陳智傑)** — Teaching Assistant, HKU Active Learning Team · MPhil Student in Robotics, HKU RoboCPS Lab.
